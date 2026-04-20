@@ -1,0 +1,22 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-04-25 04:07:16,Manila,2026-04-25,27.2 °C,26.5 °C,35.8 °C,Light drizzle,18.1 km/h,6% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-04-26,27.2 °C,26.6 °C,34.4 °C,Light drizzle,14.0 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-04-27,27.2 °C,27.2 °C,34.8 °C,Moderate drizzle,12.9 km/h,67% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-04-28,27.2 °C,27.2 °C,33.8 °C,Light drizzle,17.6 km/h,45% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-04-29,27.2 °C,26.5 °C,34.8 °C,Overcast,14.7 km/h,4% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-04-30,27.2 °C,26.0 °C,34.0 °C,Overcast,12.4 km/h,22% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:16,Manila,2026-05-01,27.2 °C,27.4 °C,35.0 °C,Overcast,11.6 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-25,27.2 °C,26.5 °C,35.8 °C,Light drizzle,18.1 km/h,6% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-26,27.2 °C,26.6 °C,34.4 °C,Light drizzle,14.0 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-27,27.2 °C,27.2 °C,34.8 °C,Moderate drizzle,12.9 km/h,67% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-28,27.2 °C,27.2 °C,33.8 °C,Light drizzle,17.6 km/h,45% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-29,27.2 °C,26.5 °C,34.8 °C,Overcast,14.7 km/h,4% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-04-30,27.2 °C,26.0 °C,34.0 °C,Overcast,12.4 km/h,22% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:27,Manila,2026-05-01,27.2 °C,27.4 °C,35.0 °C,Overcast,11.6 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-25,27.2 °C,26.5 °C,35.8 °C,Light drizzle,18.1 km/h,6% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-26,27.2 °C,26.6 °C,34.4 °C,Light drizzle,14.0 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-27,27.2 °C,27.2 °C,34.8 °C,Moderate drizzle,12.9 km/h,67% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-28,27.2 °C,27.2 °C,33.8 °C,Light drizzle,17.6 km/h,45% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-29,27.2 °C,26.5 °C,34.8 °C,Overcast,14.7 km/h,4% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-04-30,27.2 °C,26.0 °C,34.0 °C,Overcast,12.4 km/h,22% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C
+2026-04-25 04:07:38,Manila,2026-05-01,27.2 °C,27.4 °C,35.0 °C,Overcast,11.6 km/h,27% precip,1010.4 hPa,32960.0 m,22.0 °C,31.1 °C

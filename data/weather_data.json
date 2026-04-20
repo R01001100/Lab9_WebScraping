@@ -1,0 +1,47 @@
+[
+    {
+        "timestamp": "2026-04-25 04:07:43",
+        "city": "Manila",
+        "forecast_date": "2026-04-25",
+        "temperature": "27.2 °C",
+        "temperature_min": "26.5 °C",
+        "temperature_max": "35.8 °C",
+        "condition": "Light drizzle",
+        "wind": "18.1 km/h",
+        "humidity": "6% precip",
+        "pressure": "1010.4 hPa",
+        "visibility": "32960.0 m",
+        "dew_point": "22.0 °C",
+        "feels_like": "31.1 °C"
+    },
+    {
+        "timestamp": "2026-04-25 04:07:43",
+        "city": "Manila",
+        "forecast_date": "2026-04-26",
+        "temperature": "27.2 °C",
+        "temperature_min": "26.6 °C",
+        "temperature_max": "34.4 °C",
+        "condition": "Light drizzle",
+        "wind": "14.0 km/h",
+        "humidity": "27% precip",
+        "pressure": "1010.4 hPa",
+        "visibility": "32960.0 m",
+        "dew_point": "22.0 °C",
+        "feels_like": "31.1 °C"
+    },
+    {
+        "timestamp": "2026-04-25 04:07:43",
+        "city": "Manila",
+        "forecast_date": "2026-04-27",
+        "temperature": "27.2 °C",
+        "temperature_min": "27.2 °C",
+        "temperature_max": "34.8 °C",
+        "condition": "Moderate drizzle",
+        "wind": "12.9 km/h",
+        "humidity": "67% precip",
+        "pressure": "1010.4 hPa",
+        "visibility": "32960.0 m",
+        "dew_point": "22.0 °C",
+        "feels_like": "31.1 °C"
+    }
+]
